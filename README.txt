@@ -2,7 +2,9 @@ License: Creative Commons Zero v1.0 Universal
 Version 1.0
 Date: 2026-12-11
 
-Title: Data Curation Profile on Identity and Memory in Linguistics  Contributors:
+Title: Data Curation Profile on Identity and Memory in Linguistics  
+
+Contributors:
 Michaela Richter, UCLA
 Maren Arther, UCLA
 
