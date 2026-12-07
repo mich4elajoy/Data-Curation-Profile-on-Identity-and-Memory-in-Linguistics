@@ -49,5 +49,5 @@ When initially compiling the funding data, we included individual project grant 
 
 We used Python to identify inconsistencies in our data. We used it to format everything in title case when appropriate (for example, Data Collected, but not Article Title. Data Deposited is also all in lowercase because Federer et al's original coding categories are in lowercase). Python was also useful for identifying human error that could be corrected manually. For example, we spelled sociolinguistic wrong (sociolingustic) in one case, and elicitation (eliciation) in another. We filled empty cells with "Not applicable" for DOI/URL of Data Deposit, What data repository?, and DOI of Cited Data Paper?. We exported our cleaned data to a different CSV file at the end of our process. This CSV and our Python script is included in the Data Curation Profile. 
 
-Guidance for Reuse:
+**Guidance for Reuse**:  
 We hope that our findings prove useful for researchers in the field, in particular assessing the viability of data reuse. 
